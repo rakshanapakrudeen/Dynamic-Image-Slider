@@ -8,7 +8,8 @@ This project showcases a dynamic slider built using only vanilla JavaScript, HTM
 - Parallax effect for images
 - Pure vanilla JavaScript – no external libraries
 
-https://nishajas291-crypto.github.io/Dynamic-Image-Slider/
+https://rakshanapakrudeen.github.io/Dynamic-Image-Slider/
+
 
 
 
